@@ -114,10 +114,9 @@ export default function App() {
               I'm a Computer Science graduate with a background in Mathematics,
               currently pursuing my M.Tech in AI/ML at Ahmedabad University. I
               enjoy exploring intelligent systems, experimenting with computer
-              vision and building things that make me curious. Lately, I've been
-              teaching machines to understand everything from aerial footage to
-              3D heart scans. When I'm not coding, you'll probably find me
-              reading, sketching or overthinking something.
+              vision and building things that make me curious. When I'm not
+              coding, you'll probably find me reading, sketching or overthinking
+              something.
             </p>
 
             <a className="hero-contact" href="mailto:mahima98parekh@gmail.com">
