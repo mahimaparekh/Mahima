@@ -1,7 +1,8 @@
 import "./App.css";
 import NetworkSphere from "./NetworkSphere";
 import portrait from "./assets/linkedin.webp";
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useEffect } from "react";
 
 const greetingStart = "hi, it's ";
 const greetingName = "mahima.";
@@ -43,6 +44,7 @@ function TypedGreeting() {
 }
 
 export default function App() {
+  const [aboutTab, setAboutTab] = useState("skills");
   return (
     <>
       <header className="site-header">
@@ -120,10 +122,6 @@ export default function App() {
           <div className="hero-copy">
             <TypedGreeting />
 
-            <p className="hero-tagline">
-              full-time coder, part-time overthinker.
-            </p>
-
             <p className="hero-description">
               I'm a Computer Science graduate with a background in Mathematics,
               currently pursuing my M.Tech in AI/ML at Ahmedabad University. I
@@ -141,34 +139,137 @@ export default function App() {
           <NetworkSphere />
         </section>
 
-        {/* <section
+        <section
           className="about-section"
           id="about"
           aria-labelledby="about-heading"
         >
-          <div className="about-copy">
-            <h2 id="about-heading">about me</h2>
+          <div className="about-overview">
+            <div className="about-copy">
+              <h2 id="about-heading" className="about-heading">
+                about me
+              </h2>
+              <p>
+                I'm currently working on my master's thesis in whole-heart
+                segmentation, exploring how knowledge of cardiac anatomy can
+                help deep learning models better understand medical images. The
+                goal is to identify and outline seven anatomical structures in
+                3D CT and MRI scans, making it easier to analyse the heart in
+                greater detail.
+              </p>
+            </div>
 
-            <p>
-              I studied computer science and have a background in mathematics. I
-              enjoy experimenting with computer vision and building things that
-              make me curious.
-            </p>
-
-            <p>
-              When I'm not coding, you'll probably find me reading, sketching,
-              or overthinking something.
-            </p>
+            <img
+              className="hero-portrait"
+              src={portrait}
+              alt="Portrait of Mahima Parekh"
+              width={1254}
+              height={1254}
+              loading="lazy"
+            />
           </div>
 
-          <img
-            className="hero-portrait"
-            src={portrait}
-            alt="Portrait of Mahima Parekh"
-            width={1254}
-            height={1254}
-          />
-        </section> */}
+          <div className="about-details-switcher">
+            <div
+              className="about-detail-options"
+              role="group"
+              aria-label="About me details"
+            >
+              {["skills", "education", "hobbies"].map((topic) => (
+                <button
+                  key={topic}
+                  type="button"
+                  aria-pressed={aboutTab === topic}
+                  aria-controls={`about-${topic}-panel`}
+                  onClick={() => setAboutTab(topic)}
+                >
+                  {topic}
+                </button>
+              ))}
+            </div>
+
+            <div className="about-detail-panels">
+              <div id="about-skills-panel" hidden={aboutTab !== "skills"}>
+                <div className="about-skills-section">
+                  <dl className="about-skill-categories">
+                    <div>
+                      <dt>Languages</dt>
+                      <dd>
+                        Python, C/C++ JavaScript, SQL, HTML/CSS, TypeScript,
+                        Java
+                      </dd>
+                    </div>
+
+                    <div>
+                      <dt>ML / deep learning &amp; computer vision</dt>
+                      <dd>
+                        TensorFlow/Keras, PyTorch, scikit-learn, Hugging Face
+                        Transformers, Ultralytics YOLO, SAHI (tiling inference),
+                        OpenCV, Noise2Noise / Noise2Void, pandas, NumPy,
+                        Matplotlib, Seaborn, Optuna, SHAP, SciPy, CUDA,
+                        scikit-image
+                      </dd>
+                    </div>
+
+                    <div>
+                      <dt>Web &amp; backend frameworks</dt>
+                      <dd>React.js, ESLint, Node.js</dd>
+                    </div>
+
+                    <div>
+                      <dt>Databases &amp; messaging</dt>
+                      <dd>MySQL, MS SQL Server</dd>
+                    </div>
+
+                    <div>
+                      <dt>DevOps &amp; servers</dt>
+                      <dd>
+                        AWS (Elastic Services, RDS, SageMaker, LightSail),
+                        Prometheus / Grafana, OpenStack, Ansible, Kolla
+                      </dd>
+                    </div>
+
+                    <div>
+                      <dt>Tools &amp; platforms</dt>
+                      <dd>
+                        Git / GitHub , LaTeX, JupyterLab, Jupyter Notebook,
+                        Tableau, Power BI, Postman , Ubuntu / Windows Server
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div id="about-education-panel" hidden={aboutTab !== "education"}>
+                <div className="about-education">
+                  <p>
+                    <strong>M.Tech in Computer Science and Engineering</strong>
+                    <br />
+                    Ahmedabad University · Ahmedabad, India
+                    <br />
+                    AI/ML specialization · In progress
+                    <br />
+                    CGPA 3.40/4.00
+                  </p>
+
+                  <p>
+                    <strong>B.Sc. in Computer Science and Mathematics</strong>
+                    <br />
+                    University of the South Pacific · Suva, Fiji
+                    <br />
+                    Graduated in 2022 · GPA 4.33/4.50
+                  </p>
+                </div>
+              </div>
+
+              <div id="about-hobbies-panel" hidden={aboutTab !== "hobbies"}>
+                <div className="about-hobbies">
+                  <p>I like reading and sketching.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );

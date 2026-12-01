@@ -107,8 +107,8 @@ export default function NetworkSphere() {
 
           if (distance >= LINK_DISTANCE) continue;
 
-          const opacity = (1 - distance / LINK_DISTANCE) * 0.82;
-          ctx.strokeStyle = `rgba(164, 93, 231, ${opacity})`;
+          const opacity = (1 - distance / LINK_DISTANCE) * 1;
+          ctx.strokeStyle = `rgba(70, 40, 99, ${opacity})`;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
           ctx.lineTo(b.x, b.y);
