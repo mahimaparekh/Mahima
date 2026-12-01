@@ -94,6 +94,20 @@ export default function App() {
               <i className="fa-brands fa-linkedin" aria-hidden="true" />
             </a>
 
+            <a
+              href="https://leetcode.com/u/mahima1098/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LeetCode"
+            >
+              <img
+                src="https://cdn.simpleicons.org/leetcode/51495f"
+                alt=""
+                width={16}
+                height={16}
+              />
+            </a>
+
             <a href="mailto:mahima98parekh@gmail.com" aria-label="Email">
               <i className="fa-regular fa-envelope" aria-hidden="true" />
             </a>
@@ -116,7 +130,7 @@ export default function App() {
               enjoy exploring intelligent systems, experimenting with computer
               vision and building things that make me curious. When I'm not
               coding, you'll probably find me reading, sketching or overthinking
-              something.
+              an idea.
             </p>
 
             <a className="hero-contact" href="mailto:mahima98parekh@gmail.com">
