@@ -4,7 +4,6 @@ import portrait from "./assets/linkedin.webp";
 import { useState } from "react";
 import Projects from "./Projects";
 import Certifications from "./Certifications";
-import { useEffect } from "react";
 
 const greetingStart = "hi, it's ";
 const greetingName = "mahima.";
