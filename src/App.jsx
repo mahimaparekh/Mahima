@@ -45,75 +45,109 @@ function TypedGreeting() {
 }
 
 export default function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
   const [aboutTab, setAboutTab] = useState("skills");
   return (
     <>
       <header className="site-header">
         <nav className="site-nav" aria-label="Main navigation">
-          <a className="site-logo" href="#home" aria-label="Mahima, home">
+          <button
+            className="mobile-menu-toggle"
+            type="button"
+            aria-label={
+              menuOpen ? "Close navigation menu" : "Open navigation menu"
+            }
+            aria-expanded={menuOpen}
+            aria-controls="site-nav-menu"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
+          </button>
+          <a
+            className="site-logo"
+            href="#home"
+            onClick={() => setMenuOpen(false)}
+            aria-label="Mahima, home"
+          >
             mahima<span>.</span>
           </a>
 
-          <ul className="nav-links">
-            <li>
-              <a href="#about">about</a>
-            </li>
-            <li>
-              <a href="#experience">experience</a>
-            </li>
-            <li>
-              <a href="#projects">projects</a>
-            </li>
-            <li>
-              <a href="#certifications">certifications</a>
-            </li>
-          </ul>
+          <div
+            className="site-nav-menu"
+            id="site-nav-menu"
+            data-open={menuOpen}
+          >
+            <ul className="nav-links">
+              <li>
+                <a href="#about" onClick={() => setMenuOpen(false)}>
+                  about
+                </a>
+              </li>
+              <li>
+                <a href="#experience" onClick={() => setMenuOpen(false)}>
+                  experience
+                </a>
+              </li>
+              <li>
+                <a href="#projects" onClick={() => setMenuOpen(false)}>
+                  projects
+                </a>
+              </li>
+              <li>
+                <a href="#certifications" onClick={() => setMenuOpen(false)}>
+                  certifications
+                </a>
+              </li>
+            </ul>
 
-          <div className="nav-socials">
-            <a
-              href="https://github.com/mahimaparekh"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-            >
-              <i className="fa-brands fa-github" aria-hidden="true" />
-            </a>
+            <div className="nav-socials">
+              <a
+                href="https://github.com/mahimaparekh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i className="fa-brands fa-github" aria-hidden="true" />
+              </a>
 
-            <a
-              href="https://instagram.com/mahimaparekh10"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-            >
-              <i className="fa-brands fa-instagram" aria-hidden="true" />
-            </a>
+              <a
+                href="https://instagram.com/mahimaparekh10"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i className="fa-brands fa-instagram" aria-hidden="true" />
+              </a>
 
-            <a
-              href="https://linkedin.com/in/mahimaparekh"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <i className="fa-brands fa-linkedin" aria-hidden="true" />
-            </a>
+              <a
+                href="https://linkedin.com/in/mahimaparekh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i className="fa-brands fa-linkedin" aria-hidden="true" />
+              </a>
 
-            <a
-              href="https://leetcode.com/u/mahima1098/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LeetCode"
-            >
-              <img
-                src="https://cdn.simpleicons.org/leetcode/51495f"
-                alt=""
-                width={16}
-                height={16}
-              />
-            </a>
+              <a
+                href="https://leetcode.com/u/mahima1098/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LeetCode"
+              >
+                <img
+                  src="https://cdn.simpleicons.org/leetcode/51495f"
+                  alt=""
+                  width={16}
+                  height={16}
+                />
+              </a>
 
-            <a href="mailto:mahima98parekh@gmail.com" aria-label="Email">
-              <i className="fa-regular fa-envelope" aria-hidden="true" />
-            </a>
+              <a href="mailto:mahima98parekh@gmail.com" aria-label="Email">
+                <i className="fa-regular fa-envelope" aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </nav>
       </header>
