@@ -6,6 +6,7 @@
   margin-inline: auto;
   padding-block: 40px 56px;
   scroll-margin-top: 90px;
+  border-top: 1px solid var(--portfolio-divider);
 }
 
 .certifications-section h2 {

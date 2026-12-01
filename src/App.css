@@ -518,3 +518,45 @@
   display: block;
   visibility: hidden;
 }
+.hero-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin-top: 24px;
+  padding-inline: 18px;
+  border: 1px solid #dfccec;
+  border-radius: 10px;
+  background-color: #f7f0fc;
+  color: var(--portfolio-accent);
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+.hero-contact:hover {
+  border-color: var(--portfolio-accent);
+  background-color: #efe2f8;
+  color: var(--portfolio-accent);
+}
+
+.hero-contact span {
+  transition: transform 160ms ease;
+}
+
+.hero-contact:hover span {
+  transform: translate(2px, -2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-contact,
+  .hero-contact span {
+    transition: none;
+  }
+
+  .hero-contact:hover span {
+    transform: none;
+  }
+}

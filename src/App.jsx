@@ -2,6 +2,8 @@ import "./App.css";
 import NetworkSphere from "./NetworkSphere";
 import portrait from "./assets/linkedin.webp";
 import { useState } from "react";
+import Projects from "./Projects";
+import Certifications from "./Certifications";
 import { useEffect } from "react";
 
 const greetingStart = "hi, it's ";
@@ -132,7 +134,7 @@ export default function App() {
             </p>
 
             <a className="hero-contact" href="mailto:mahima98parekh@gmail.com">
-              Let’s connect <span aria-hidden="true">↗</span>
+              Let’s connect.
             </a>
           </div>
 
@@ -151,11 +153,14 @@ export default function App() {
               </h2>
               <p>
                 I'm currently working on my master's thesis in whole-heart
-                segmentation, exploring how knowledge of cardiac anatomy can
-                help deep learning models better understand medical images. The
-                goal is to identify and outline seven anatomical structures in
-                3D CT and MRI scans, making it easier to analyse the heart in
-                greater detail.
+                segmentation, investigating how anatomical knowledge can improve
+                the way deep learning models interpret cardiac images. My
+                research focuses on segmenting seven structures of the heart
+                from 3D CT and MRI scans, exploring how models can use the
+                heart's anatomical relationships to produce more accurate and
+                meaningful segmentations. It's an intersection of medical
+                imaging, computer vision and deep learning, with the broader
+                goal of making automated cardiac image analysis more reliable.
               </p>
             </div>
 
@@ -270,6 +275,9 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <Projects />
+        <Certifications />
       </main>
     </>
   );
