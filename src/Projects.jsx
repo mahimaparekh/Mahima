@@ -8,14 +8,14 @@ const projects = [
     summary:
       "Developed a traditional ML-based pipeline using Random Forest and SIFT features for re-identification for multi-object tracking in drone footage. On VisDrone, our tracker increased MOTA from 17.28 to 29.30.",
     tags: ["OpenCV", "Random Forest", "SIFT"],
-    github: "https://github.com/Aagam41/ML_2026_5_Epochalypse",
+    github: "https://github.com/mahimaparekh/ML_2026_5_Epochalypse",
   },
   {
     title: "Deep Learning Tracker for Small Objects",
     summary:
       "Designed a deep learning pipeline combining SAHI tiling strategy and YOLO11 with a Siamese Re-ID Network to detect and track small objects in UAV footage.",
     tags: ["YOLO11", "SAHI", "BoT-SORT"],
-    github: "https://github.com/Aagam41/CV_2026_7_TheConvolutioners",
+    github: "https://github.com/mahimaparekh/CV_2026_7_TheConvolutioners",
   },
   {
     title: "Fluorescence Microscopy Image Denoising",
@@ -37,6 +37,7 @@ const projects = [
     summary:
       "Designed a reactive-deliberative Mars rover agent simulation that combines reflex-based battery monitoring with A* search for optimal route planning evaluated on multiple heuristics.",
     tags: ["A* Search", "Heuristics", "Agent Modelling"],
+    github: "",
   },
 ];
 
