@@ -213,7 +213,7 @@ export default function App() {
               role="group"
               aria-label="About me details"
             >
-              {["skills", "education", "hobbies"].map((topic) => (
+              {["skills", "education", "others"].map((topic) => (
                 <button
                   key={topic}
                   type="button"
@@ -300,9 +300,16 @@ export default function App() {
                 </div>
               </div>
 
-              <div id="about-hobbies-panel" hidden={aboutTab !== "hobbies"}>
+              <div id="about-hobbies-panel" hidden={aboutTab !== "others"}>
                 <div className="about-hobbies">
-                  <p>I like reading and sketching.</p>
+                  <p>
+                    When I'm not busy convincing my code to work, I'm usually
+                    reading a book, scribbling in a notebook, or attempting to
+                    cover a song on my ukulele. I enjoy writing, doodling, and
+                    urban sketching (making ordinary streets look a little more
+                    alive). I also have a soft spot for suspense films, plot
+                    twists, and occasionally going outside to touch grass.
+                  </p>
                 </div>
               </div>
             </div>
