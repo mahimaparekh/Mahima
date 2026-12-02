@@ -188,6 +188,7 @@
     rgba(164, 93, 231, 0.12),
     transparent 70%
   );
+  touch-action: none;
 }
 
 @media (max-width: 760px) {

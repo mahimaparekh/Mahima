@@ -47,6 +47,12 @@ export default function NetworkSphere() {
       pointer = null;
     }
 
+    function handlePointerUp(event) {
+      if (event.pointerType !== "mouse") {
+        clearPointer();
+      }
+    }
+
     function moveNodes() {
       for (const node of nodes) {
         if (pointer) {
@@ -139,7 +145,9 @@ export default function NetworkSphere() {
       }
     }
 
+    canvas.addEventListener("pointerdown", updatePointer);
     canvas.addEventListener("pointermove", updatePointer);
+    canvas.addEventListener("pointerup", handlePointerUp);
     canvas.addEventListener("pointerleave", clearPointer);
     canvas.addEventListener("pointercancel", clearPointer);
     reducedMotion.addEventListener("change", syncMotion);
@@ -147,7 +155,9 @@ export default function NetworkSphere() {
 
     return () => {
       cancelAnimationFrame(frameId);
+      canvas.removeEventListener("pointerdown", updatePointer);
       canvas.removeEventListener("pointermove", updatePointer);
+      canvas.removeEventListener("pointerup", handlePointerUp);
       canvas.removeEventListener("pointerleave", clearPointer);
       canvas.removeEventListener("pointercancel", clearPointer);
       reducedMotion.removeEventListener("change", syncMotion);
