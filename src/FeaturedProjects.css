@@ -1,0 +1,129 @@
+.featured-projects {
+  position: relative;
+  margin-bottom: 36px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #12123e;
+  color: #fff;
+}
+
+.featured-slide {
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-height: clamp(320px, 48vw, 460px);
+  isolation: isolate;
+}
+
+.featured-image,
+.featured-slide::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.featured-image {
+  z-index: -2;
+  object-fit: cover;
+  object-position: center;
+}
+
+.featured-slide::after {
+  z-index: -1;
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    rgb(0 0 33 / 0.06) 15%,
+    rgb(0 0 33 / 0.35) 46%,
+    rgb(0 0 33 / 0.95) 100%
+  );
+}
+
+.featured-caption {
+  box-sizing: border-box;
+  width: min(100%, 660px);
+  margin-inline: auto;
+  padding: 16px 64px 22px;
+  text-align: center;
+}
+
+.featured-caption h3 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.featured-caption p {
+  margin: 8px auto 4px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.featured-github,
+.featured-arrow {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.featured-github {
+  color: #d0a9f5;
+  font-size: 1.35rem;
+  text-decoration: none;
+}
+
+.featured-arrow {
+  position: absolute;
+  top: 42%;
+  transform: translateY(-50%);
+  border: 1px solid rgb(255 255 255 / 0.35);
+  background: rgb(0 0 33 / 0.65);
+  font: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.featured-arrow--previous {
+  left: 16px;
+}
+
+.featured-arrow--next {
+  right: 16px;
+}
+
+.featured-arrow:hover {
+  background: #12123e;
+}
+
+.featured-github:hover {
+  color: #fff;
+}
+
+.featured-arrow:focus-visible,
+.featured-github:focus-visible {
+  outline: 2px solid #d0a9f5;
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .featured-caption {
+    padding-inline: 20px;
+  }
+
+  .featured-arrow {
+    top: 30%;
+  }
+
+  .featured-arrow--previous {
+    left: 10px;
+  }
+
+  .featured-arrow--next {
+    right: 10px;
+  }
+}

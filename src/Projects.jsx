@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import "./Projects.css";
+import FeaturedProjects from "./FeaturedProjects";
 
 const projects = [
   {
@@ -86,6 +87,8 @@ export default function Projects() {
       aria-labelledby="projects-heading"
     >
       <h2 id="projects-heading">projects</h2>
+
+      <FeaturedProjects />
 
       <div className="projects-grid" ref={gridRef}>
         {projects.map(({ title, status, summary, tags, github }) => (
