@@ -651,3 +651,47 @@
     display: none;
   }
 }
+@media (max-width: 760px) {
+  .site-header {
+    background-color: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .site-header::before,
+  .site-nav-menu[data-open="true"] {
+    background-color: rgb(255 255 255 / 0.78);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+
+  .site-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  .site-nav {
+    position: static;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .mobile-menu-toggle {
+    flex-shrink: 0;
+    margin-inline-start: auto;
+  }
+
+  .site-nav-menu[data-open="true"] {
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    z-index: 1;
+    margin: 0;
+    padding: 12px var(--portfolio-gutter) 16px;
+    border-top: 0;
+    border-bottom: 1px solid var(--portfolio-divider);
+  }
+}
