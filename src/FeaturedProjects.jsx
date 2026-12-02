@@ -13,7 +13,7 @@ const featuredProjects = [
     title: "Whole-Heart Segmentation",
     description:
       "My master’s thesis tests whether anatomy and boundary supervision help nnU-Net outline seven heart structures in 3D CT and MRI scans.",
-    image: "whole-heart.webp",
+    image: "heart.png",
     github: "https://github.com/mahimaparekh/whole-heart-segmentation",
   },
 ];
