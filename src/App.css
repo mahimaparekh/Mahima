@@ -710,3 +710,17 @@
     backdrop-filter: blur(12px);
   }
 }
+
+@media (max-width: 760px) {
+  .hero .hero-copy,
+  .about-overview .about-copy,
+  #projects-heading,
+  #certifications-heading {
+    text-align: center;
+  }
+
+  .hero .hero-description,
+  .about-overview .about-copy p {
+    margin-inline: auto;
+  }
+}
