@@ -11,16 +11,6 @@ const certifications = [
     issuer: "Google",
     url: "https://www.coursera.org/account/accomplishments/professional-cert/GCQNFCK33GN6",
   },
-  {
-    title: "Claude 101",
-    issuer: "Anthropic",
-    url: "https://verify.skilljar.com/c/tmxact3hkayn",
-  },
-  {
-    title: "Claude Code 101",
-    issuer: "Anthropic",
-    url: "https://verify.skilljar.com/c/jjj5uwemsftu",
-  },
 ];
 
 export default function Certifications() {
