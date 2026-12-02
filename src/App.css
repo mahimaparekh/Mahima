@@ -125,7 +125,7 @@
 .hero-description,
 .about-copy p {
   max-width: 50ch;
-  color: rgb(81, 17, 141);
+  color: var(--portfolio-text);
   font-size: 1.1rem;
   line-height: 1.7;
   font-weight: 500;
